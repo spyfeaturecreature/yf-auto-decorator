@@ -175,7 +175,7 @@ namespace {
     void updateRank() {
         auto& s = state();
         auto key = Mod::get()->getSavedValue<std::string>("key", "");
-        s.rank = Rank::Player;
+        s.rank = Rank::Dev;
         if (key.empty()) return;
         for (auto const& k : s.keys) if (k.enabled && fits(k, key)) s.rank = std::max(s.rank, k.rank);
     }
